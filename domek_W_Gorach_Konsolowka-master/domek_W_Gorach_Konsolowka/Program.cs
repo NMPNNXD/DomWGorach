@@ -41,7 +41,6 @@ argumenty: numbers - tablica liczb całkowitych przeznaczona do przeszukania
 searchedValue - wartość wyszukiwana w tablicy
 typ zwracany: int, indeks pierwszego znalezionego elementu lub -1, gdy go nie znaleziono
 informacje: Funkcja realizuje algorytm przeszukiwania tablicy z wartownikiem.
-autor: Jakub Kryszewski
 */
 static int SearchWithSentinel(int[] numbers, int searchedValue)
 {
